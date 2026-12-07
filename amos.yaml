@@ -16,7 +16,7 @@ services:
     # Guaranteed share under contention (the cuspr lesson) — plenty for the
     # demo tier; the app is a single Next.js server.
     resources:
-      cpus: 1.0
+      cpus: 0.5
     health_check:
       path: /up
       interval: 30
